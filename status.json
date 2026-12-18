@@ -1,0 +1,21 @@
+{
+  "at": "2026-12-18T23:27:40Z",
+  "agents": {
+    "lead": {
+      "state": "idle",
+      "started": null,
+      "finished": null,
+      "ok": true,
+      "summary": "",
+      "runs_today": 0
+    },
+    "client": {
+      "state": "idle",
+      "started": null,
+      "finished": null,
+      "ok": true,
+      "summary": "",
+      "runs_today": 0
+    }
+  }
+}
