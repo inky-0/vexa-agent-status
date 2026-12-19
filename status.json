@@ -1,10 +1,10 @@
 {
-  "at": "2026-12-19T20:27:59Z",
+  "at": "2026-12-19T20:33:54Z",
   "agents": {
     "lead": {
-      "state": "idle",
-      "started": "2026-12-19T20:25:35Z",
-      "finished": "2026-12-19T20:27:58Z",
+      "state": "running",
+      "started": "2026-12-19T20:33:54Z",
+      "finished": null,
       "ok": true,
       "summary": "planned 2 chats",
       "runs_today": 110
