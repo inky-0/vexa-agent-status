@@ -1,21 +1,21 @@
 {
-  "at": "2026-12-20T21:16:58Z",
+  "at": "2026-12-20T21:30:01Z",
   "agents": {
     "lead": {
       "state": "idle",
-      "started": "2026-12-20T21:15:00Z",
-      "finished": "2026-12-20T21:16:58Z",
+      "started": "2026-12-20T21:24:14Z",
+      "finished": "2026-12-20T21:25:20Z",
       "ok": true,
-      "summary": "planned 2 chats",
-      "runs_today": 70
+      "summary": "planned 1 chat",
+      "runs_today": 72
     },
     "client": {
-      "state": "running",
+      "state": "idle",
       "started": "2026-12-20T21:15:38Z",
-      "finished": null,
+      "finished": "2026-12-20T21:30:00Z",
       "ok": true,
       "summary": "edits pass, 1 item",
-      "runs_today": 21
+      "runs_today": 22
     }
   }
 }
