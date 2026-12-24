@@ -1,10 +1,10 @@
 {
-  "at": "2026-12-24T14:19:57Z",
+  "at": "2026-12-24T14:20:46Z",
   "agents": {
     "lead": {
-      "state": "idle",
-      "started": "2026-12-24T13:45:23Z",
-      "finished": "2026-12-24T14:19:57Z",
+      "state": "running",
+      "started": "2026-12-24T14:20:46Z",
+      "finished": null,
       "ok": false,
       "summary": "restarted mid run",
       "runs_today": 24
