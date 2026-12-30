@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-30T16:32:10Z",
+  "at": "2026-12-30T16:36:21Z",
   "agents": {
     "lead": {
       "state": "idle",
@@ -10,12 +10,12 @@
       "runs_today": 47
     },
     "client": {
-      "state": "running",
+      "state": "idle",
       "started": "2026-12-30T16:25:14Z",
-      "finished": null,
+      "finished": "2026-12-30T16:36:21Z",
       "ok": true,
-      "summary": "texts pass, 1 item",
-      "runs_today": 15
+      "summary": "edits pass, 1 item",
+      "runs_today": 16
     }
   }
 }
