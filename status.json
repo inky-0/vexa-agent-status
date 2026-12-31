@@ -1,10 +1,10 @@
 {
-  "at": "2026-12-31T23:10:35Z",
+  "at": "2026-12-31T23:10:37Z",
   "agents": {
     "lead": {
-      "state": "error",
-      "started": "2026-12-31T23:09:50Z",
-      "finished": "2026-12-31T23:10:35Z",
+      "state": "running",
+      "started": "2026-12-31T23:10:35Z",
+      "finished": null,
       "ok": false,
       "summary": "planner failed (1 of 3)",
       "runs_today": 168
