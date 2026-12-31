@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-31T16:08:57Z",
+  "at": "2026-12-31T16:13:26Z",
   "agents": {
     "lead": {
       "state": "idle",
@@ -10,9 +10,9 @@
       "runs_today": 59
     },
     "client": {
-      "state": "idle",
-      "started": "2026-12-31T16:01:01Z",
-      "finished": "2026-12-31T16:03:54Z",
+      "state": "running",
+      "started": "2026-12-31T16:13:25Z",
+      "finished": null,
       "ok": true,
       "summary": "care pass, 15 items",
       "runs_today": 6
